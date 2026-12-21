@@ -1,0 +1,6 @@
+mysql-connector-python
+python-dotenv
+openpyxl
+matplotlib
+reportlab
+pytest
